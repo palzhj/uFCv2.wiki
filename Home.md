@@ -6,9 +6,9 @@ The uFC is a double-width Advanced Mezzanine Card (AMC) conceived to serve a sma
 ## Specification：
 * FPGA: Kintex XC7K325T-2FFG900I
 * Configuration
- * JTAG header provided for use with Xilinx download cables such as the Platform Cable USB II or Digilent usb cable
- * 32M-Byte Quad SPI Flash
- * AMC backboard
+  * JTAG header provided for use with Xilinx download cables such as the Platform Cable USB II or Digilent usb cable
+  * 32M-Byte Quad SPI Flash
+  * AMC backboard JTAG
 * Memory
   * 8G-Byte DDR3L SODIMM 500MHz / 64Gbps
   * 2K-bit I2C Serial EEPROM with EUI-48™ Identity
