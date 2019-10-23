@@ -12,10 +12,9 @@ The uFC is a double-width Advanced Mezzanine Card (AMC) conceived to serve a sma
 * Memory
   * 8GByte DDR3L SODIMM 500MHz / 64Gbps
   * 2Kbit I2C Serial EEPROM with EUI-48™ Identity
-
-Communication & Networking
-	SFP / SFP+ cage x2
-	UART To USB Bridge
+* Communication & Networking
+  *SFP/SFP+ cage x2
+  *UART To USB Bridge
 
 Expansion Connectors
 	FMC-HPC (Partial Population) connector x2(4 GTX Transceiver, 116 single-ended or 58 differential (34 LA & 24 HA) user defined signals)
