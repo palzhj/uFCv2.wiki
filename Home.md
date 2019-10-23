@@ -5,7 +5,6 @@ The uFC is a double-width Advanced Mezzanine Card (AMC) conceived to serve a sma
 <img src="https://github.com/palzhj/uFC/blob/master/readme/uFCv2.jpg" width="400px">
 
 ## Specification：
-
 * Core: Xilinx Kintex FPGA XC7K325T-2FFG900I
 * Memory
   * Up to 8G-Byte DDR3L SODIMM with 64-bit wide data bus, capable of data transfer rate up to 64 Gbps at 500 MHz
@@ -15,6 +14,7 @@ The uFC is a double-width Advanced Mezzanine Card (AMC) conceived to serve a sma
   * JTAG header provided for use with Xilinx download cables such as the Platform Cable USB II or Digilent usb cable
   * JTAG from AMC backboard 
 <img src="https://github.com/palzhj/uFC/blob/master/readme/jtag.jpg" width="400px">
+
 * Communication & Networking
   * SFP/SFP+ cage x2
   * UART To USB Bridge
@@ -35,6 +35,7 @@ The uFC is a double-width Advanced Mezzanine Card (AMC) conceived to serve a sma
   * Jitter attenuated clock
     * Based on cross-point switches and programmable clock multipliers, the clock distribution circuit offers a large selection of input clock sources (e.g. the LEMO connectors in the front/rear panel, the AMC clocks, the FMC clocks, or onboard oscillators). This makes the uFC give users the possibility of implementing various high speed serial data protocols for custom applications.
 <img src="https://github.com/palzhj/uFC/blob/master/readme/clocking.jpg" width="400px">
+
 * Power
   * 12V wall adapter
   * Voltage and Current measurement and management capability
