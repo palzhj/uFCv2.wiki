@@ -1,7 +1,7 @@
 # uFC - MicroTCA fast control board
 
 To provide the generic clock, trigger and control function and fulﬁll the data transmission performance requirement in high  energy physics (HEP) experiments, a MicroTCA Fast Control board (uFC) was developed based on the Advanced Mezzanine  Card (AMC) speciﬁcation. Built around the Xilinx Kintex-7 FPGA, the uFC provides users with a platform with data memory, reference clock, trigger and SFP+ (Small Form-factor Pluggable) connections that are required in general experiments. In  addition, it has access to two on-board FPGA Mezzanine Card (FMC) sockets with a large array of conﬁgurable I/O and
-high-speed links up to 10 Gbps. T
+high-speed links up to 10 Gbps.
 
 <img src="https://github.com/palzhj/uFC/blob/master/readme/uFCv2.jpg" width="400px">
 
