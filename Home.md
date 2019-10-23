@@ -2,7 +2,7 @@
 
 The uFC is a double-width Advanced Mezzanine Card (AMC) conceived to serve a small and simple system residing either inside a MicroTCA crate or on a bench with a link to a PC and it is based on a high-performance Kintex FPGA. The uFC can interface with two SFP+ transceiver modules, each operating at bi-directional data rates of up to 10Gbps. The uFC I/O capability can be further enhanced with two FPGA Mezzanine Cards (FMCs).The two high-pin-count FMC sockets each provide up to 58 user-specific differential I/O pairs directly connected to the FPGA as well as two differential clock inputs and two differential clock outputs. Concerning the AMC high speed serial connectivity, the uFC provides two Gigabit Ethernet (GbE) and one 2nd generation four-lane PCI Express (PCIe x4 GEN2) interfaces. The uFC offers a large selection of input clock sources (AMC clocks, FMC clocks, front panel clock connector or on-board oscillators).
 
-<img src="https://github.com/palzhj/uFC/blob/master/readme/uFCv2.jpg" width="400px" align="middle">
+<img src="https://github.com/palzhj/uFC/blob/master/readme/uFCv2.jpg" width="400px">
 
 ## Specification：
 
@@ -14,6 +14,7 @@ The uFC is a double-width Advanced Mezzanine Card (AMC) conceived to serve a sma
 * Configuration
   * JTAG header provided for use with Xilinx download cables such as the Platform Cable USB II or Digilent usb cable
   * JTAG from AMC backboard 
+<img src="https://github.com/palzhj/uFC/blob/master/readme/jtag.jpg" width="400px">
 * Communication & Networking
   * SFP/SFP+ cage x2
   * UART To USB Bridge
@@ -33,7 +34,9 @@ The uFC is a double-width Advanced Mezzanine Card (AMC) conceived to serve a sma
   * White Rabbit clocking which provides sub-nanosecond synchronization
   * Jitter attenuated clock
     * Based on cross-point switches and programmable clock multipliers, the clock distribution circuit offers a large selection of input clock sources (e.g. the LEMO connectors in the front/rear panel, the AMC clocks, the FMC clocks, or onboard oscillators). This makes the uFC give users the possibility of implementing various high speed serial data protocols for custom applications.
+<img src="https://github.com/palzhj/uFC/blob/master/readme/clocking.jpg" width="400px">
 * Power
   * 12V wall adapter
   * Voltage and Current measurement and management capability
+<img src="https://github.com/palzhj/uFC/blob/master/readme/power.jpg" width="400px">
 
